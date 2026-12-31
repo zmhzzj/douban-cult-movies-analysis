@@ -1,0 +1,17 @@
+# Python
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.venv/
+venv/
+
+# 大型原始数据与中间产物（见 data/README.md）
+data/*.csv
+movies_with_clusters.csv
+*.rar
+*.zip
+
+# 编辑器 / 系统
+.DS_Store
+.vscode/
+.idea/
